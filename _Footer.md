@@ -1,0 +1,1 @@
+Library developed by [Merlo17](https://github.com/Merlo17) and [matteo-crypto](https://github.com/matteo-crypto) for the Embedded Software for the Internet of Things at the University of Trento.
