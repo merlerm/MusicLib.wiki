@@ -7,7 +7,7 @@ typedef struct Note {
     float tempo;
 } Note_t; 
 ```
-where [Frequency_t](##Frequency) is another custom structure defining the specific frequency the buzzer has to pulse at to play that note and the [tempo](##Tempo) is a multiplier value to identify how long the note should play for.
+where [Frequency_t](#Frequency) is another custom structure defining the specific frequency the buzzer has to pulse at to play that note and the [tempo](#Tempo) is a multiplier value to identify how long the note should play for.
 
 Every song must be terminated with a special note, `{ END, 0 }`, to signal the library where the song ends and (eventually) where it needs to loop. 
 
