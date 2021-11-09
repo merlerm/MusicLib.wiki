@@ -1,10 +1,10 @@
 # Creating a Song
 In our musicLib a song is defined as an array of notes, so you'll need to get familiar with the structure of a note to create your own songs. 
 We define a note as a structure: 
-`typedef struct Note {\n
-    Frequency_t frequency;\n
-    float tempo;\n
-} Note_t;`,
+```typedef struct Note {
+    Frequency_t frequency;
+    float tempo;
+} Note_t;```,
 where [Frequency_t](## Frequency) is another custom structure defining the specific frequency the buzzer has to pulse at to play that note and the [tempo](## Tempo) is a multiplier value to identify how long the note should play for.
 
 ## Frequency
