@@ -31,7 +31,33 @@ Note that by default, the notes are shifted up by an octave: for example, to cal
 #### Divider
 If you want to, you can use TI's DriverLib clock dividers in this field to modify the main clock's running frequency. Of course, the value you use to calculate the frequencies as described in the previous paragraph also changes.
 
-### Table of Predefined Note Constants
+## Tempo
+The tempo field in the note is a multiplier that describes how long the note itself is, based around a quarter. The multiplier will then be multiplied with the main song tempo to get the actual timer value for the single note.
+
+For example, a quarter note will be `{ NOTE, 1 }`, while an eighth note will be `{ NOTE, 0.5 }`. Any value between 0 and 8 is fine, but please do not go above 8 (or DOUBLE), or things might break at slow tempos. 
+The library also has a set of predefined values you can use to have more readable code and to write songs easier:
+### Table of Predefined Note Tempo Constants
+
+| Tempo           | Multiplier |
+| --------------  | ---------- |
+| QUARTER         | 1          |
+| HALF            | 2          |
+| WHOLE           | 4          |
+| DOUBLE          | 8          |
+| EIGHTH          | 0.5        |
+| SIXTEENTH       | 0.25       |
+| THIRTYSECOND    | 0.125      |
+| QUARTER_DOT     | 1.5        |
+| HALF_DOT        | 3          |
+| WHOLE_DOT       | 6          |
+| EIGHTH_DOT      | 0.75       |
+| SIXTEENTH_DOT   | 0.375      |
+| THIRTYSECOND_DOT| 0.1875     |
+| QUARTER_DOT_DOT | 1.75       |
+| HALF_DOT_DOT    | 3.5        |
+| EIGHTH_DOT_DOT  | 0.875      |
+
+### Table of Predefined Note Frequency Constants
 Assume the divider field always equals to `TIMER_A_CLOCKSOURCE_DIVIDER_1`
 
 | Note        | Clock |
