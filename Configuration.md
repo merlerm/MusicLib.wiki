@@ -20,7 +20,7 @@ For example, take this configuration array:
 This means the song will start at note 1 with a tempo of 1000 and a volume of 30, then change at note 20 to a tempo of 500 and a volume of 10 and stay with this setting until the end of the song or a loop, in which case it will start with the note 1 configuration again.
 
 ## Tempo Values
-The tempo value for a song can go anywhere from 1 (fastest) to TEMPO_UPPERBOUND (8191), to avoid overflow. Tempo numbers above the bound **might break with very long notes** (for example, every value above 2<sup>13</sup> (8192) will break DOUBLE (8) notes, every value above 2<sup>14</sup> (16384) will break FULL (4) notes and so on. Keep this in mind if you wish to have tempos slower than the provided upper bound.
+The tempo value for a song can go anywhere from 1 (fastest) to TEMPO_UPPERBOUND (8191), to avoid overflow. Tempo numbers above the bound **might break with very long notes** (for example, every value above 2<sup>13</sup> (8192) will break DOUBLE (8) notes, every value above 2<sup>14</sup> (16384) will break WHOLE (4) notes and so on. Keep this in mind if you wish to have tempos slower than the provided upper bound.
 
 You can also use a set of predefined tempo values, if you so wish:
 
@@ -46,6 +46,6 @@ You can also use a set of predefined volume values, if you so wish:
 | ---------------- | ----------- |
 | PIANISSIMO       | 1.0f        | 
 | PIANO            | 2.0f        |
-| MODERATO         | 5.0f        |
-| FORTE            | 25.0f       |
-| FORTISSIMO       | 50.0f       |
+| MODERATO         | 4.0f        |
+| FORTE            | 17.5f       |
+| FORTISSIMO       | 30.0f       |
